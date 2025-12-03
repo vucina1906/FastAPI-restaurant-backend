@@ -1,8 +1,8 @@
 # FastAPI Restaurant Backend
 
-Small FastAPI backend for a restaurant / fast-food ordering system.
+FastAPI backend for a restaurant / fast-food ordering system.
 
-The idea of the project is simple:
+The idea of the project is:
 
 - Users can **register and log in**
 - Some users are **admins**
